@@ -1,5 +1,8 @@
 # hermes-agent-docker
 
+> [!NOTE]
+> This repository is archived. An official Hermes Agent Docker image is now available: https://hermesagent.com/docs/user-guide/docker
+
 Minimal Docker image packaging for [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
 ## Image contents
